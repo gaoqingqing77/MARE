@@ -61,6 +61,16 @@ evalcap/
 
 Please follow the respective licenses and distribution terms of these tools.
 
+## Pretrained Checkpoint
+
+The pretrained MARE checkpoint is available in [GitHub Releases](https://github.com/gaoqingqing77/MARE/releases/tag/v1.0.0).
+
+**Download:** [MARE_best.pth](https://github.com/gaoqingqing77/MARE/releases/download/v1.0.0/MARE_best.pth)
+
+The checkpoint contains the trained MARE parameters. The corresponding pretrained backbone models and required dataset should be prepared separately.
+
+Please specify the downloaded checkpoint using the `--delta_file` argument when running inference.
+
 ## Citation
 
 If you find our work or code useful for your research, please consider citing our paper:
